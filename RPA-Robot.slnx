@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Robot.App/Robot.App.csproj" />
+  <Project Path="Robot.Core/Robot.Core.csproj" />
+  <Project Path="Robot.Domain/Robot.Domain.csproj" />
+  <Project Path="Robot.Ifrastructure/Robot.Ifrastructure.csproj" />
+</Solution>
